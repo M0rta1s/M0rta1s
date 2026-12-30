@@ -19,7 +19,7 @@ I enjoy building end-to-end embedded systems—from low-level peripheral drivers
 
 ## 📌 At a Glance
 
-- 🎓 **Education:** B.Eng. in Automation (Class of 2027 · 2023.09 – 2027.06)
+- 🎓 **Education:** B.Eng. in Automation (Class of 2027)
 - 💻 **Core Stack:** C/C++, Python (PyQt), FreeRTOS, ROS 2 (C++ / QoS / Gazebo), Linux, CMake, Git
 - 🔧 **MCU & Hardware:** STM32, ESP32 (ESP-IDF) · STOP+RTC low-power wakeup, Circular DMA · Oscilloscope & Logic Analyzer
 - 🔌 **Protocols:** UART, RS485 (Modbus RTU), I²C, SPI, BLE (NimBLE), USB & custom frame parsing
@@ -27,20 +27,19 @@ I enjoy building end-to-end embedded systems—from low-level peripheral drivers
   - **sEMG Intent Recognition & Collaborative Dexterous Hand** — `ESP32 (FreeRTOS 500Hz + Xtensa lock-free SPSC ring buffer) + Linux / ROS 2` (95.2% accuracy, <70ms end-to-end latency)
   - **High-Speed USB Virtual Oscilloscope & Host Tool** — Real-time MCU signal acquisition and host-side waveform visualization
   - **ESP32 Smart Health Monitoring Devices** — Sensor acquisition, wireless telemetry, and embedded firmware
-- 🏆 **Honors:** Blue Bridge Cup Provincial 1st Prize · CET-4 · NCRE Level 2
 
 <details>
 <summary>🇨🇳 中文简介 / Chinese Version</summary>
 
 ## 👋 关于我
 
-我是**自动化专业 2027 届本科生（马森森 / Mortal）**，专注于**嵌入式底层固件开发、低功耗架构、RTOS/Linux 中间件以及自动化测试工具链研发**。
+我是**自动化专业本科生**，专注于**嵌入式底层固件开发、低功耗架构、RTOS/Linux 中间件以及自动化测试工具链研发**。
 
 热衷于构建软硬件协同的完整嵌入式系统——涵盖外设底层驱动、实时任务调度、USB/BLE/Modbus 通信协议以及 Python 上位机调试与可视化工具。
 
 ## 📌 个人概况
 
-- 🎓 **学历专业：** 自动化 · 本科（2027 届 · 2023.09 – 2027.06）
+- 🎓 **学历专业：** 自动化 · 本科（2027 届）
 - 💻 **技术栈：** C/C++、Python (PyQt)、FreeRTOS、ROS 2（C++ 节点 / QoS / Gazebo）、Linux、CMake、Git
 - 🔧 **硬件与底层：** STM32 / ESP32（ESP-IDF）、STOP+RTC 周期唤醒、循环 DMA 采集、示波器与逻辑分析仪底层排障
 - 🔌 **通信协议：** UART、RS485 (Modbus RTU)、I²C、SPI、BLE (NimBLE)、USB 及私有帧解析
@@ -48,6 +47,5 @@ I enjoy building end-to-end embedded systems—from low-level peripheral drivers
   - **肌电感知与意图识别协作灵巧手系统** — `ESP32 (FreeRTOS 500Hz + Xtensa 无锁 SPSC 环形队列) + Linux / ROS 2`，分类准确率 95.2%，全链路控制延时 <70ms
   - **高速 USB 虚拟示波器与上位机** — 嵌入式端实时高速采集与上位机波形展示
   - **ESP32 智能健康监测设备** — 传感器采集、无线传输与设备端固件
-- 🏆 **证书与竞赛：** 蓝桥杯省一等奖 · CET-4 · 计算机二级
 
 </details>
